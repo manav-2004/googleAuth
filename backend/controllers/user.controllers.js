@@ -31,4 +31,7 @@ export const login = async(req, res)=>{
     }
 
 
+    const user = await Teacher.findById(id).populate("myTest") 
+
+
 }
